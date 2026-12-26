@@ -1,0 +1,120 @@
+/* .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 14px 5%;
+  background: #fff8ec;
+}
+.logo { font-size: 1.5rem; font-weight: 700; color: #6b3e1e; }
+.nav-links { display: flex; align-items: center; gap: 24px; }
+.nav-links a.active {
+  background: #e0a43a;
+  color: #4a2410;
+  padding: 6px 16px;
+  border-radius: 999px;
+}
+.menu-btn { display: none; background: none; border: 0; font-size: 1.6rem; cursor: pointer; }
+
+@media (max-width: 700px) {
+  .menu-btn { display: block; }
+  .nav-links { display: none; width: 100%; flex-direction: column; padding-top: 12px; }
+  .nav-links.open { display: flex; }
+} */
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 16px 5%;
+  background: #fff8ec;
+  border-bottom: 2px solid #f0d9b5;      /* subtle divider */
+  box-shadow: 0 2px 8px rgba(107, 62, 30, 0.08);
+  font-weight: 600;                       /* base boldness */
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 800;                       /* extra bold */
+  color: #6b3e1e;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-links a {
+  font-weight: 700;                       /* bold links */
+  color: #4a2410;
+  text-decoration: none;
+  font-size: 1rem;
+  letter-spacing: 0.3px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.nav-links a:hover {
+  background: #f5e3c2;
+  color: #6b3e1e;
+}
+
+.nav-links a.active {
+  background: #e0a43a;
+  color: #4a2410;
+  font-weight: 800;                       /* boldest active */
+  padding: 6px 16px;
+  border-radius: 999px;
+  box-shadow: 0 2px 6px rgba(224, 164, 58, 0.4);
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  border: 0;
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #6b3e1e;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+.menu-btn:hover {
+  background: #f5e3c2;
+}
+
+@media (max-width: 700px) {
+  .menu-btn { display: block; }
+
+  .nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding-top: 14px;
+    margin-top: 10px;
+    border-top: 1px solid #f0d9b5;
+  }
+
+  .nav-links.open { display: flex; }
+
+  .nav-links a {
+    width: 100%;
+    padding: 10px 14px;
+    border-radius: 10px;
+  }
+
+  .nav-links a.active {
+    width: 100%;
+    text-align: left;
+  }
+}

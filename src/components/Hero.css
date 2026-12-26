@@ -1,0 +1,24 @@
+ .hero {
+  position: relative;
+  width: 100%;
+  padding: 0;
+  background: none;
+}
+
+.hero-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+ Clickable area over the Shop Now button 
+ .hero-shop {
+  position: absolute;
+  left: 13.3%;
+  top: 54.9%;
+  width: 19.6%;
+  height: 11.2%;
+  border-radius: 999px;
+  cursor: pointer;
+} 
+

@@ -1,0 +1,9 @@
+.tilt {
+  transition: transform 0.15s ease-out, box-shadow 0.3s;
+  transform-style: preserve-3d;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(107, 62, 30, 0.15);
+}
+.tilt:hover {
+  box-shadow: 0 25px 45px rgba(107, 62, 30, 0.35);
+}
